@@ -1,13 +1,248 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/truck.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>INTEGRIX Fletes - Cotizador</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integrix Fletes - Servicio de Fletes en León</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px 50px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+            line-height: 1.5;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 16px 32px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: #25D366;
+            color: white;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        }
+
+        .btn-primary:hover {
+            background-color: #20bd5a;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+        }
+
+        .btn-secondary {
+            background-color: white;
+            color: #667eea;
+            border: 2px solid #667eea;
+        }
+
+        .btn-secondary:hover {
+            background-color: #667eea;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* Sections */
+        section {
+            background: white;
+            padding: 50px 20px;
+        }
+
+        section:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+            color: #2d3748;
+            text-align: center;
+        }
+
+        /* Benefits Section */
+        .benefits ul {
+            list-style: none;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .benefits li {
+            padding: 15px 0 15px 40px;
+            position: relative;
+            font-size: 1.05rem;
+            color: #4a5568;
+        }
+
+        .benefits li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #25D366;
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+
+        /* Story Section */
+        .story p {
+            max-width: 550px;
+            margin: 0 auto;
+            font-size: 1.05rem;
+            color: #4a5568;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        /* Share Section */
+        .share {
+            text-align: center;
+        }
+
+        .share p {
+            max-width: 550px;
+            margin: 0 auto 30px;
+            font-size: 1.05rem;
+            color: #4a5568;
+            line-height: 1.8;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2d3748;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        footer .phone {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #25D366;
+        }
+
+        footer p {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        /* Responsive */
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .btn {
+                padding: 14px 28px;
+                font-size: 1rem;
+                width: 100%;
+                max-width: 300px;
+            }
+
+            footer .phone {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="container">
+            <h1>¿Necesitas un flete en la zona?</h1>
+            <p>Somos una empresa joven de fletes que ofrece mudanzas pequeñas, traslado de muebles, electrodomésticos y compras grandes. Nuestro enfoque es brindarte un servicio cuidado, puntual y con precio justo.</p>
+            <a href="https://wa.me/5214772317995?text=Hola%2C%20quiero%20guardar%20tu%20contacto%20para%20futuros%20fletes." class="btn btn-primary" target="_blank">Guardar contacto por WhatsApp</a>
+        </div>
+    </div>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <h2>¿Cómo podemos ayudarte?</h2>
+            <ul>
+                <li>Mudanzas pequeñas y traslados dentro de la ciudad</li>
+                <li>Transporte de muebles y electrodomésticos</li>
+                <li>Ayuda con compras grandes (tiendas, mueblerias, etc.)</li>
+                <li>Servicio puntual, cuidadoso y con trato amable</li>
+                <li>Precios justos y claros desde el primer contacto</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story">
+        <div class="container">
+            <h2>Somos una empresa joven de la zona</h2>
+            <p>Estamos iniciando operaciones con muchas ganas de hacer las cosas bien. Buscamos ganarnos la confianza de los vecinos ofreciendo un servicio de calidad en cada servicio. Sabemos lo importante que es cuidar tus pertenencias y cumplir con los tiempos acordados. Si nos das la oportunidad de atender tu primer servicio, te aseguramos que haremos todo lo posible para superar tus expectativas.</p>
+        </div>
+    </section>
+
+    <!-- Share Section -->
+    <section class="share">
+        <div class="container">
+            <h2>Ayúdanos a crecer</h2>
+            <p>Si crees que a algún familiar, vecino o amigo le podría servir este servicio, agradeceríamos muchísimo que lo recomiendes. El apoyo de la comunidad es fundamental para nosotros.</p>
+            <a href="https://wa.me/?text=Hola%2C%20te%20comparto%20este%20servicio%20de%20fletes%20de%20la%20zona%20por%20si%20alg%C3%BAn%20d%C3%ADa%20lo%20necesitas%3A%20https%3A%2F%2Fwa.me%2F5214772317995" class="btn btn-secondary" target="_blank">Compartir por WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="phone">+52 1 477 231 7995</div>
+            <p>Guarda este número o esta página para cuando necesites un flete.</p>
+            <p>Servicio principalmente para zona norte de León y alrededores.</p>
+            <p style="margin-top: 30px; font-size: 0.9rem; opacity: 0.7;">Integrix Fletes © 2025</p>
+        </div>
+    </footer>
+</body>
 </html>
